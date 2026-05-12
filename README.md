@@ -20,7 +20,7 @@ _________________________________________________________________
 5. Войти: rushan.chernyshov@inbox.ru / HFGDRET765
 ```
 ## Вход в личный кабинет
-<img width="496" height="487" alt="image" src="https://github.com/user-attachments/assets/b2d05284-c15c-48bf-b363-83fa6cf0dafe" />
+<img width="1100" height="1080" alt="image" src="https://github.com/user-attachments/assets/70bf8628-632f-4194-8785-0947231360f0" />
 
 ## Главная менюшка
 <img width="1186" height="692" alt="image" src="https://github.com/user-attachments/assets/37625fdd-f9bf-4f53-936b-fa14744bed5b" />
