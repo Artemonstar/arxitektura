@@ -23,7 +23,8 @@ _________________________________________________________________
 <img width="1100" height="1080" alt="image" src="https://github.com/user-attachments/assets/70bf8628-632f-4194-8785-0947231360f0" />
 
 ## Главная менюшка
-<img width="1186" height="692" alt="image" src="https://github.com/user-attachments/assets/37625fdd-f9bf-4f53-936b-fa14744bed5b" />
+<img width="1851" height="1080" alt="image" src="https://github.com/user-attachments/assets/8eb0b129-e393-4d8d-9209-35f4ae32d27c" />
+
 
 ## Кнопка монитор ТА
 <img width="1284" height="691" alt="image" src="https://github.com/user-attachments/assets/b756f717-e8c7-473b-a1fd-96fdfb845f6f" />
