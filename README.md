@@ -43,5 +43,6 @@ _________________________________________________________________
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/566a9fba-401b-42ab-8921-a24ef7e6d0ef" />
 
 ## Мой SqLite(база данных) [пока-что только 1 пользователь]
-<img width="1920" height="1079" alt="image" src="https://github.com/user-attachments/assets/6f336d3c-3baa-47d0-95e5-17e7efaec783" />
+<img width="1922" height="1080" alt="image" src="https://github.com/user-attachments/assets/0e07cb31-e7ea-4fbe-b906-738bac51a6ab" />
+
 
